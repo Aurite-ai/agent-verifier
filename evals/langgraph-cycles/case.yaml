@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: langgraph-cycles
+description: Detection on tests/fixtures/langgraph_cycles (1 files to flag, 2 clean).
+tags: [verify-patterns]
+context:
+  scaffold_script: scaffold.sh
