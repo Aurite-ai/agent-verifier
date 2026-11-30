@@ -40,7 +40,7 @@ The skill was invoked in all 50 plugin runs.
 
 - The fixtures are small, single-pattern files. A capable model handles them when asked directly.
 - Only the `verify-patterns` checks are covered. There are no security, quality or language fixtures yet.
-- `tests/fixtures/README.md` expects `large_prompt.md` to pass, but `verify-patterns` flags prompts within 20% of the 4,000-token threshold, and that file is about 3,200 to 3,500 tokens. The two disagree; this suite asks only whether a prompt exceeds the threshold.
+- `large_prompt.md` is 12,699 bytes (~3,175 tokens by the skill's chars / 4 rule), just below the 3,200-token start of the skill's 20% borderline band. A debug run outside this suite over-counted it as ~14,000 characters and flagged it as borderline. This suite asks only whether a prompt exceeds the threshold, so that flag does not affect the scores above.
 
 ## Next
 

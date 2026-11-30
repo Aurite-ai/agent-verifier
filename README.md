@@ -590,6 +590,8 @@ Because Agent Verifier runs as an AI agent skill rather than a deterministic par
 | Pattern-matched | `[P]` | Mechanical — rule applied exactly as specified to code structure | High, but not guaranteed identical: an AI model applies the rule, so results can vary between runs or models |
 | Heuristic | `[H]` | Judgment — requires interpretation of intent or quality | Best-effort — may vary |
 
+Measured results for the pattern checks, including run-to-run consistency and a comparison with Claude without the plugin, are in [evals/RESULTS.md](evals/RESULTS.md).
+
 **Pattern-matched checks** (reliable):
 
 | Check | What it looks for |
