@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: tool-registry
+description: Detection on tests/fixtures/tool_registry (1 files to flag, 3 clean).
+tags: [verify-patterns]
+context:
+  scaffold_script: scaffold.sh

@@ -121,10 +121,10 @@ Cross-reference: registered `search_docs`, `write_file`, `run_tests` · hallucin
 
 | File | Size | Tokens (est.) | Expected |
 |------|------|---------------|----------|
-| `small_prompt.md` | 314 bytes | ~78 tokens | ✅ Pass |
-| `large_prompt.md` | 12,847 bytes | ~3,212 tokens | ✅ Pass (under 4K threshold) |
+| `small_prompt.md` | 331 bytes | ~83 tokens | ✅ Pass |
+| `large_prompt.md` | 12,699 bytes | ~3,175 tokens | ✅ Pass (under 4K threshold) |
 
-**Note:** The large_prompt.md is actually ~3.2K tokens, below the 4K warning threshold. For a true warning test, a prompt would need to exceed ~16KB.
+**Note:** `large_prompt.md` is ~3,175 tokens, below the 4K warning threshold and just below the 20% borderline band (3,200 tokens) in `verify-patterns`. Because it sits so close to that band, a run that over-counts its size may flag it for a tokenizer check. For a true warning test, a prompt would need to exceed ~16KB.
 
 ### LangGraph Cycle Analysis (`langgraph_cycles/`)
 
@@ -186,8 +186,8 @@ When running verification on all fixtures, expect a report like:
 - [ ] ❌ Hallucinated tool: `execute_sql` referenced in prompt.md
 
 ### Context Management
-- [x] `small_prompt.md` - 78 tokens (under threshold)
-- [x] `large_prompt.md` - ~3,212 tokens (under 4K threshold)
+- [x] `small_prompt.md` - 83 tokens (under threshold)
+- [x] `large_prompt.md` - ~3,175 tokens (under 4K threshold)
 
 ## Findings
 
